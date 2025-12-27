@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spa-radise</title>
+    <link rel="stylesheet" href="homePageCss.css">
+    <link href="https://fonts.googleapis.com/css2?family=Ysabeau+Infant&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="top-banner">
+    <div class="logo-container">
+        <a href="#" class="logo-link">
+            <img src="logo.png" alt="Spa-radise" class="logo">
+        </a>
+    </div>
+
+    <header>
+        <nav class="nav">
+            <button class="menu-toggle" aria-expanded="false" aria-controls="mainMenu">☰ Menu</button>
+            <ul id="mainMenu">
+                <li><a href="#">Treatments</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Book a Treatment</a></li>
+            </ul>
+        </nav>
+    </header>
+</div>
+
+<main>
+    <section class="hero">
+        <h1>Welcome to Spa-radise</h1>
+        <p>A peaceful escape for body and mind</p>
+        <video id="heroVideo" controls>
+            <source src="Video.mp4" type="video/mp4">
+        </video>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-column">
+            <img src="אבנים חמות.jpeg" alt="Spa Stones" class="footer-img">
+        </div>
+
+        <div class="footer-column center-col">
+            <div class="testimonials">
+                <h3>Guest Reviews</h3>
+                <div class="testimonial-item">
+                    <p>"An oasis of calm in the middle of the city. Truly a paradise experience."</p>
+                    <span class="author">- Emily R.</span>
+                </div>
+                <div class="testimonial-item">
+                    <p>"The hot stone massage was life-changing. I'll definitely be back!"</p>
+                    <span class="author">- Michael B.</span>
+                </div>
+                <div class="testimonial-item">
+                    <p>"Professional staff and a very relaxing atmosphere. Highly recommended."</p>
+                    <span class="author">- Sophia W.</span>
+                </div>
+                <div class="testimonial-item">
+                    <p>"The best birthday gift I've ever received. Pure bliss from start to finish."</p>
+                    <span class="author">- David L.</span>
+                </div>
+            </div>
+
+            <div class="contact-details-wrapper">
+                <div class="contact-details">
+                    <p>Dizengoff 55 St, Tel-Aviv | +972-527781690</p>
+                    <p>Spa-radise@gmail.com</p>
+                    <div class="social-icons">
+                        <a href="#"><img src="facebook.svg" alt="FB"></a>
+                        <a href="#"><img src="instagram.svg" alt="IG"></a>
+                        <a href="#"><img src="whatsapp.svg" alt="WA"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-column">
+            <img src="pic1 מגבות.jpeg" alt="Spa Towels" class="footer-img">
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 Spa-radise. All rights reserved.</p>
+            <div class="bottom-links">
+                <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    // Mobile menu toggle
+    const toggle = document.querySelector('.menu-toggle');
+    const menu = document.getElementById('mainMenu');
+    if (toggle && menu) {
+        toggle.addEventListener('click', () => {
+            const isOpen = menu.classList.toggle('open');
+            toggle.setAttribute('aria-expanded', String(isOpen));
+        });
+    }
+});
+</script>
+
+</body>
+</html>
